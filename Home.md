@@ -1,0 +1,1 @@
+There is a help file in the program's documents folder.
